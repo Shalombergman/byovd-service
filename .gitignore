@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Secrets & Config
+.env
+
+# Data (We don't want to commit the generated CSVs)
+data/
+*.csv
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

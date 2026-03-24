@@ -1,0 +1,13 @@
+*.csv
+*.zip
+*.xml
+VulnerableDriverBlockList/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.venv/
+.git/
+.gitignore
+data/
+*.csv
+.vscode/
